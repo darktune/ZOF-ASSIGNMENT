@@ -1,0 +1,21 @@
+Zero of Functions (ZOF) Solver - Web GUI Deployment Information
+
+
+Student Information:
+
+Name: OGAH VICTOR ITODO
+Matric Number: 22CG031902
+
+Deployment Information:
+
+Platform Used: Render
+Live URL of Hosted Application: 
+
+
+GitHub Repository Information:
+
+GitHub Repository Link: https://github.com/vickiogah-ux/CSC431_PROJECT_1
+
+
+
+
